@@ -2,7 +2,7 @@
 Version=1.0
 Name=ObsidianOS Control Center
 Comment=Manage ObsidianOS slots, updates, and backups.
-Exec=/usr/bin/obsidian-control.py
+Exec=/usr/bin/obsidian-control
 Icon=preferences-system
 Terminal=false
 Type=Application
