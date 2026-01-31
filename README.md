@@ -1,7 +1,8 @@
 # DEPRECATED
 
 ObsidianOS Control Center has been deprecated in favor of [the new ObsidianOS KCM Module](https://github.com/Obsidian-OS/kcm).
-\- neo <neo@obsidianos.xyz>
+
+\- neo \<neo@obsidianos.xyz\>
 
 # ObsidianOS Control Center
 
