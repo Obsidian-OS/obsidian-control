@@ -1,3 +1,8 @@
+# DEPRECATED
+
+ObsidianOS Control Center has been deprecated in favor of [the new ObsidianOS KCM Module](https://github.com/Obsidian-OS/kcm).
+\- neo <neo@obsidianos.xyz>
+
 # ObsidianOS Control Center
 
 A graphical control panel for managing ObsidianOS system operations, including backups, slot management, and system updates. This application provides a user-friendly interface for the `obsidianctl` command-line tool.
